@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTech Store | Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 min-h-screen flex flex-col">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass py-4 transition-all" id="navbar">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-blue-600 tracking-tighter">EDU<span class="text-slate-800">TECH</span></a>
+            <div class="hidden md:flex space-x-8 font-medium items-center">
+                <a href="index.html" class="nav-link text-slate-600">Home</a>
+                <a href="produk.html" class="nav-link text-slate-600">Produk</a>
+                <a href="login.html" class="nav-link active">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content: Login Box -->
+    <main class="flex-grow flex items-center justify-center pt-32 pb-20 hero-pattern px-6">
+        <div class="w-full max-w-md bg-white/80 backdrop-blur-xl rounded-[2.5rem] shadow-2xl border border-white p-10" data-aos="zoom-in" data-aos-duration="800">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-extrabold text-slate-900">Selamat Datang!</h2>
+                <p class="text-slate-500 mt-2">Masuk untuk mulai belanja teknologi</p>
+            </div>
+
+            <form action="#" class="space-y-5">
+                <!-- Nama/Email -->
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Nama atau Email</label>
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-slate-400">
+                            <i class="fas fa-envelope"></i>
+                        </span>
+                        <input type="text" class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition" placeholder="example@mail.com">
+                    </div>
+                </div>
+
+                <!-- Password -->
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Password</label>
+                    <div class="relative">
+                        <span class="absolute inset-y-0 left-0 pl-4 flex items-center text-slate-400">
+                            <i class="fas fa-lock"></i>
+                        </span>
+                        <input type="password" class="w-full pl-11 pr-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition" placeholder="••••••••">
+                    </div>
+                </div>
+
+                <!-- Jenis Kelamin -->
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-2">Jenis Kelamin</label>
+                    <div class="grid grid-cols-2 gap-4">
+                        <label class="flex items-center justify-center py-3 px-4 rounded-xl border border-slate-200 cursor-pointer hover:bg-blue-50 hover:border-blue-300 transition group">
+                            <input type="radio" name="gender" class="hidden peer">
+                            <span class="text-slate-600 peer-checked:text-blue-600 peer-checked:font-bold">Laki-laki</span>
+                        </label>
+                        <label class="flex items-center justify-center py-3 px-4 rounded-xl border border-slate-200 cursor-pointer hover:bg-pink-50 hover:border-pink-300 transition group">
+                            <input type="radio" name="gender" class="hidden peer">
+                            <span class="text-slate-600 peer-checked:text-pink-600 peer-checked:font-bold">Perempuan</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Button -->
+                <button type="submit" class="w-full bg-blue-600 text-white py-4 rounded-xl font-bold text-lg hover:bg-blue-700 shadow-lg shadow-blue-200 transition transform active:scale-95 mt-4">
+                    Masuk Sekarang
+                </button>
+            </form>
+
+            <p class="text-center text-slate-500 mt-8 text-sm">
+                Belum punya akun? <a href="#" class="text-blue-600 font-bold hover:underline">Daftar Gratis</a>
+            </p>
+        </div>
+    </main>
+
+    <!-- Footer Modern -->
+    <footer class="bg-slate-900 text-white py-8 border-t border-slate-800">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                    <i class="fas fa-dna text-sm"></i>
+                </div>
+                <span class="font-bold tracking-tight">EDU<span class="text-blue-400">TECH</span></span>
+            </div>
+            
+            <p class="text-slate-400 text-sm text-center">
+                &copy; 2027 Website ini dibuat oleh <span class="text-blue-400 font-medium">Putra</span>
+            </p>
+
+            <div class="flex space-x-5 text-slate-500">
+                <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-github"></i></a>
+                <a href="#" class="hover:text-blue-400 transition"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

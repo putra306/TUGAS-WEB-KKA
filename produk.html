@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTech Store | Katalog Produk</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Efek transisi halus khusus untuk card produk */
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .product-card:hover {
+            transform: translateY(-12px);
+        }
+        .filter-btn {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-slate-50">
+
+    <nav class="fixed w-full z-50 glass py-4 transition-all" id="navbar">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-blue-600 tracking-tighter">
+                EDU<span class="text-slate-800">TECH</span>
+            </a>
+            
+            <div class="hidden md:flex space-x-8 font-medium items-center">
+                <a href="index.html" class="nav-link text-slate-600">Home</a>
+                <a href="produk.html" class="nav-link active">Produk</a>
+                <a href="login.html" class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition shadow-lg shadow-blue-200">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-12 hero-pattern">
+        <div class="container mx-auto px-6 text-center" data-aos="fade-down" data-aos-duration="1000">
+            <span class="text-blue-600 font-semibold uppercase tracking-wider text-sm">Katalog EduTech</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mt-2 mb-4">Peralatan Sekolah & Teknologi</h1>
+            <p class="text-slate-600 max-w-2xl mx-auto">Temukan ekosistem belajar digital terbaikmu di sini. Mulai dari gadget canggih hingga alat tulis premium bersertifikat.</p>
+            
+            <div class="mt-10 flex flex-wrap justify-center gap-3">
+                <button class="filter-btn bg-blue-600 text-white px-6 py-2.5 rounded-full font-medium shadow-md shadow-blue-200">Semua Produk</button>
+                <button class="filter-btn bg-white text-slate-600 hover:bg-blue-50 hover:text-blue-600 px-6 py-2.5 rounded-full font-medium border border-slate-200 shadow-sm">Teknologi</button>
+                <button class="filter-btn bg-white text-slate-600 hover:bg-blue-50 hover:text-blue-600 px-6 py-2.5 rounded-full font-medium border border-slate-200 shadow-sm">Alat Sekolah</button>
+                <button class="filter-btn bg-white text-slate-600 hover:bg-blue-50 hover:text-blue-600 px-6 py-2.5 rounded-full font-medium border border-slate-200 shadow-sm">Aksesoris</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-24">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative h-56 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=600&q=80" alt="Laptop ASUS" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                        <span class="absolute top-4 left-4 bg-blue-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">Tech</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-900 line-clamp-1">ASUS ZenBook Pro 14</h3>
+                        <p class="text-slate-500 text-sm mt-2 line-clamp-2">Laptop tipis performa tinggi, sangat ideal untuk mahasiswa informatika, desain, dan produktivitas tinggi.</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <div>
+                                <span class="block text-xs text-slate-400">Harga</span>
+                                <span class="text-lg font-extrabold text-blue-600">Rp 16.250.000</span>
+                            </div>
+                            <button class="bg-slate-900 text-white p-3 rounded-2xl hover:bg-blue-600 transition shadow-md">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative h-56 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80" alt="Tas Sekolah" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                        <span class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">Alat Sekolah</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-900 line-clamp-1">Ergonomic Smart Backpack</h3>
+                        <p class="text-slate-500 text-sm mt-2 line-clamp-2">Tas punggung anti-air dengan kompartemen laptop khusus dan desain ergonomis pelindung tulang belakang.</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <div>
+                                <span class="block text-xs text-slate-400">Harga</span>
+                                <span class="text-lg font-extrabold text-blue-600">Rp 450.000</span>
+                            </div>
+                            <button class="bg-slate-900 text-white p-3 rounded-2xl hover:bg-blue-600 transition shadow-md">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100" data-aos="fade-up" data-aos-delay="300">
+                    <div class="relative h-56 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=80" alt="Tablet Pintar" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                        <span class="absolute top-4 left-4 bg-blue-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">Tech</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-900 line-clamp-1">iPad Air Gen 5 M1</h3>
+                        <p class="text-slate-500 text-sm mt-2 line-clamp-2">Tablet super kencang berkat chip M1. Sangat pas untuk mencatat materi pelajaran dan menggambar digital.</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <div>
+                                <span class="block text-xs text-slate-400">Harga</span>
+                                <span class="text-lg font-extrabold text-blue-600">Rp 9.899.000</span>
+                            </div>
+                            <button class="bg-slate-900 text-white p-3 rounded-2xl hover:bg-blue-600 transition shadow-md">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100" data-aos="fade-up" data-aos-delay="400">
+                    <div class="relative h-56 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=600&q=80" alt="Alat Tulis" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                        <span class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">Alat Sekolah</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-900 line-clamp-1">Premium Pastel Study Set</h3>
+                        <p class="text-slate-500 text-sm mt-2 line-clamp-2">Paket alat tulis estetik warna pastel isi 12 macam, meningkatkan semangat belajar dan kerapihan catatan.</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <div>
+                                <span class="block text-xs text-slate-400">Harga</span>
+                                <span class="text-lg font-extrabold text-blue-600">Rp 185.000</span>
+                            </div>
+                            <button class="bg-slate-900 text-white p-3 rounded-2xl hover:bg-blue-600 transition shadow-md">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative h-56 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=600&q=80" alt="Keyboard" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                        <span class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">Aksesoris</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-900 line-clamp-1">Mechanical Keyboard Wireless 75%</h3>
+                        <p class="text-slate-500 text-sm mt-2 line-clamp-2">Keyboard mekanikal nirkabel dengan switch responsif, nyaman untuk mengetik tugas sekolah jangka panjang.</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <div>
+                                <span class="block text-xs text-slate-400">Harga</span>
+                                <span class="text-lg font-extrabold text-blue-600">Rp 720.000</span>
+                            </div>
+                            <button class="bg-slate-900 text-white p-3 rounded-2xl hover:bg-blue-600 transition shadow-md">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative h-56 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=600&q=80" alt="Tumbler" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                        <span class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">Alat Sekolah</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-900 line-clamp-1">Smart Tumbler LED Temp</h3>
+                        <p class="text-slate-500 text-sm mt-2 line-clamp-2">Termos pintar penunjuk suhu digital otomatis. Menjaga minumanmu tetap hangat/dingin seharian di sekolah.</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <div>
+                                <span class="block text-xs text-slate-400">Harga</span>
+                                <span class="text-lg font-extrabold text-blue-600">Rp 135.000</span>
+                            </div>
+                            <button class="bg-slate-900 text-white p-3 rounded-2xl hover:bg-blue-600 transition shadow-md">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100" data-aos="fade-up" data-aos-delay="300">
+                    <div class="relative h-56 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Headphone" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                        <span class="absolute top-4 left-4 bg-blue-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">Tech</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-900 line-clamp-1">EduSound ANC Headphone</h3>
+                        <p class="text-slate-500 text-sm mt-2 line-clamp-2">Dilengkapi peredam bising (ANC) untuk fokus belajar, mendengarkan kelas online atau podcast edukasi tanpa gangguan.</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <div>
+                                <span class="block text-xs text-slate-400">Harga</span>
+                                <span class="text-lg font-extrabold text-blue-600">Rp 1.150.000</span>
+                            </div>
+                            <button class="bg-slate-900 text-white p-3 rounded-2xl hover:bg-blue-600 transition shadow-md">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-100" data-aos="fade-up" data-aos-delay="400">
+                    <div class="relative h-56 overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?auto=format&fit=crop&w=600&q=80" alt="Lampu Belajar" class="w-full h-full object-cover transition-transform duration-700 hover:scale-110">
+                        <span class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">Aksesoris</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-lg font-bold text-slate-900 line-clamp-1">Smart LED Desk Lamp</h3>
+                        <p class="text-slate-500 text-sm mt-2 line-clamp-2">Lampu meja pintar dengan pengaturan temperatur cahaya ramah mata (Eye Care) dan wireless charging dock.</p>
+                        <div class="mt-6 flex justify-between items-center">
+                            <div>
+                                <span class="block text-xs text-slate-400">Harga</span>
+                                <span class="text-lg font-extrabold text-blue-600">Rp 399.000</span>
+                            </div>
+                            <button class="bg-slate-900 text-white p-3 rounded-2xl hover:bg-blue-600 transition shadow-md">
+                                <i class="fas fa-shopping-bag"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-bold mb-4">EduTech Store</h2>
+            <p class="text-slate-400 mb-8">Menyediakan solusi teknologi untuk edukasi masa kini.</p>
+            <p class="text-slate-500 text-sm">© 2026 EduTech Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

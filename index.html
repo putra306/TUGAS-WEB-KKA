@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduTech Store | Modern Landing Page</title>
+    
+    <!-- Framework & Library (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Link ke file CSS (Satu level) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass py-4 transition-all" id="navbar">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-blue-600 tracking-tighter">
+                EDU<span class="text-slate-800">TECH</span>
+            </a>
+            
+            <div class="hidden md:flex space-x-8 font-medium items-center">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="produk.html" class="nav-link text-slate-600">Produk</a>
+                <a href="login.html" class="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition shadow-lg shadow-blue-200">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center pt-20 hero-pattern">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-up" data-aos-duration="1000">
+                <div class="inline-block px-4 py-1 rounded-full bg-blue-100 text-blue-600 text-sm font-semibold mb-4">
+                    Toko Edukasi #1 di Indonesia
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 leading-tight">
+                    Belajar Lebih <br>
+                    <span id="typed" class="text-blue-600"></span>
+                </h1>
+                <p class="mt-6 text-lg text-slate-600 max-w-lg">
+                    Dapatkan perangkat teknologi terbaru dan alat tulis berkualitas untuk menunjang produktivitas belajarmu.
+                </p>
+                <div class="mt-10 flex flex-wrap gap-4">
+                    <a href="produk.html" class="bg-slate-900 text-white px-8 py-4 rounded-2xl hover:bg-slate-800 transition transform hover:-translate-y-1 shadow-xl">
+                        Lihat Produk
+                    </a>
+                    <div class="flex items-center gap-3 px-4">
+                        <div class="flex -space-x-3">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=1" alt="">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=2" alt="">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?u=3" alt="">
+                        </div>
+                        <span class="text-sm font-medium text-slate-500">10k+ Siswa Puas</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative" data-aos="zoom-in-left" data-aos-duration="1500">
+                <div class="absolute -z-10 top-0 right-0 w-72 h-72 bg-blue-200 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob"></div>
+                <div class="absolute -z-10 bottom-0 left-0 w-72 h-72 bg-purple-200 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000"></div>
+                <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=800&q=80" 
+                     alt="Tech" class="rounded-[2rem] shadow-2xl border-8 border-white">
+            </div>
+        </div>
+    </section>
+
+    <!-- JS Libraries -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    
+    <!-- Script Eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
